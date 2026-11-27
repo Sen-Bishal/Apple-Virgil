@@ -1,0 +1,12 @@
+# A macOS app. With no [signing] section it gets an ad-hoc signature, which is enough
+# to run it on your own Apple-silicon Mac.
+
+[app]
+name = "HelloMac"
+bundle_id = "com.example.hellomac"
+platform = "macos"
+min_os = "13.0"
+
+[build]
+sources = ["src"]
+frameworks = ["Cocoa"]

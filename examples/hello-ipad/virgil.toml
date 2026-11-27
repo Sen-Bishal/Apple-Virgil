@@ -1,0 +1,21 @@
+# apple-virgil project manifest. Paths are relative to this file.
+
+[app]
+name = "HelloIPad"
+# Change this to a bundle id your provisioning profile allows.
+bundle_id = "com.example.helloipad"
+# ios (iPhone + iPad), ipados (iPad only) or macos
+platform = "ipados"
+min_os = "16.0"
+version = "1.0"
+build_number = "1"
+
+[build]
+sources = ["src"]
+frameworks = ["UIKit", "Foundation"]
+
+[signing]
+# Put these in examples/hello-ipad/signing/ (git-ignored). See "Signing" in README.md.
+p12 = "signing/dev.p12"
+p12_password_file = "signing/p12-password.txt"
+profile = "signing/dev.mobileprovision"

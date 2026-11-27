@@ -1,0 +1,11 @@
+/target/
+build/
+
+# Signing material never belongs in git.
+signing/
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.key
+*.csr

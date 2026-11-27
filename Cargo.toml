@@ -1,0 +1,14 @@
+[workspace]
+resolver = "3"
+members = ["crates/virgil-core", "crates/virgil-cli"]
+
+# Unpacking Xcode.xip means decompressing many GB of xz. Without optimizations that's far too
+# slow, so optimize the decoder even in debug builds.
+[profile.dev.package.lzma-rust2]
+opt-level = 3
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = ""

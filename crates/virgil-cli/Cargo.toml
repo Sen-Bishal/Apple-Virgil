@@ -1,0 +1,11 @@
+[package]
+name = "virgil"
+description = "Command-line front end for apple-virgil"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+virgil-core = { version = "0.1.0", path = "../virgil-core" }
